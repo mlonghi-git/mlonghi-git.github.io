@@ -17,5 +17,3 @@ Sito statico personale pronto per GitHub Pages.
 4. In **Build and deployment**, seleziona **Deploy from a branch**.
 5. Scegli il branch `main` e la cartella `/ (root)`.
 6. Premi **Save** e attendi la pubblicazione.
-
-L'indirizzo sarà `https://TUO-USERNAME.github.io/NOME-REPOSITORY/`. Per ottenere `https://TUO-USERNAME.github.io/`, il repository deve chiamarsi esattamente `TUO-USERNAME.github.io`.
